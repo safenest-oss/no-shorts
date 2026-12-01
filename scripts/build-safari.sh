@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
-# Builds a package for testing in Safari on macOS (see docs/safari-test.md):
+# Builds the package for adding the extension manually to Safari on macOS:
 #   dist/no-shorts-safari-v<version>.zip
+#     START-HERE.html     (installation guide in English)
+#     START-TUTAJ.html    (installation guide in Polish)
 #     no-shorts-safari/   (load this folder as a temporary extension)
 set -euo pipefail
 
@@ -23,6 +25,7 @@ mkdir -p "${STAGE}/no-shorts-safari"
 
 cp manifest.json content.css content.js LICENSE "${STAGE}/no-shorts-safari/"
 cp -r icons "${STAGE}/no-shorts-safari/icons"
+cp installer/safari/START-HERE.html installer/safari/START-TUTAJ.html "${STAGE}/"
 
 (cd "${STAGE}" && zip -r -q "../no-shorts-safari-v${VERSION}.zip" .)
 rm -rf "${STAGE}"

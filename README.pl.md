@@ -46,6 +46,12 @@ Pobierz nową wersję, podmień zawartość folderu i kliknij ikonę odświeżan
 
 Zwykłe rozszerzenie może też wyłączyć dziecko, które ma pełną kontrolę nad profilem, więc najlepiej działa razem z nadzorem i rozmową o tym, po co z niego korzystacie.
 
+## Safari na Macu (ręcznie, tymczasowo)
+
+Wydania nowsze niż v1.0.3 zawierają plik `no-shorts-safari-vX.Y.Z.zip`. Pobierz go z [najnowszego wydania](https://github.com/safenest-oss/no-shorts/releases/latest), rozpakuj i otwórz `START-TUTAJ.html`.
+
+**To nie jest stała ochrona:** Safari usuwa ręcznie dodane rozszerzenie po zamknięciu przeglądarki, najpóźniej po 24 godzinach. Potrzebne jest nowe Safari na Macu (nie działa na iPhonie ani iPadzie). Do codziennego użytku wybierz wersję ze sklepu Chrome.
+
 ## Jak sprawdzić, że działa
 
 Otwórz [youtube.com](https://www.youtube.com) i sprawdź:

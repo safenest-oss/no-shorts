@@ -22,7 +22,7 @@ No Shorts is a Chrome extension (Manifest V3) that removes YouTube Shorts. It is
 
 - `main` is always what is released (the Chrome Web Store version and the latest GitHub release). Never commit directly to it once branch protection is on.
 - `develop` is the integration branch. Branch from it: `feat/<topic>`, `fix/<topic>`, `docs/<topic>`, then open a pull request into `develop`.
-- Release: open a pull request `develop` -> `main`, bump `version` in `manifest.json`, merge, then publish a GitHub release tagged `v<version>` with **Target: `main`** (the default branch is `develop`, so pick `main` explicitly in the release form). The workflow builds the zip. Upload the store zip (`scripts/build-store.sh`) to the Chrome Web Store.
+- Release: open a pull request `develop` -> `main`, bump `version` in `manifest.json`, merge, then publish a GitHub release tagged `v<version>` with **Target: `main`** (the default branch is `develop`, so pick `main` explicitly in the release form). The workflow builds the install and Safari zips. Upload the store zip (`scripts/build-store.sh`) to the Chrome Web Store.
 - Urgent fix of a released version: branch from `main` (`fix/<topic>`), pull request into `main`, then merge `main` back into `develop`.
 - Use Conventional Commits. Commits are authored by the repo owner (see below).
 
@@ -33,14 +33,14 @@ No Shorts is a Chrome extension (Manifest V3) that removes YouTube Shorts. It is
 | `manifest.json` | Extension manifest. `version` must match the release tag (`v` + version) |
 | `content.css` | Hides Shorts UI. **One selector per rule on purpose**, so one unsupported selector cannot drop the rest |
 | `content.js` | Redirects `/shorts/ID` to `/watch?v=ID` and hides Shorts by link and visible text (fallback when YouTube renames elements) |
-| `installer/` | Step-by-step guides for parents: `START-HERE.html` (English) and `START-TUTAJ.html` (Polish). Keep them in sync |
+| `installer/` | Step-by-step guides for parents: `START-HERE.html` (English) and `START-TUTAJ.html` (Polish); Safari versions in `installer/safari/`. Keep them in sync |
 | `scripts/build-store.sh` | Builds `dist/no-shorts-store-vX.Y.Z.zip` for the Chrome Web Store dashboard (manifest at the zip root) |
 | `store/LISTING.md` | Texts, permission justifications and checklist for the Chrome Web Store listing |
 | `PRIVACY.md` | Privacy policy (its URL is used in the store listing) |
-| `scripts/build-safari.sh` | Builds `dist/no-shorts-safari-vX.Y.Z.zip` (a folder to load as a temporary extension in Safari on macOS) and checks Apple's 112-character limit on the manifest description |
+| `scripts/build-safari.sh` | Builds `dist/no-shorts-safari-vX.Y.Z.zip` (guides + a folder to load as a temporary extension in Safari on macOS) and checks Apple's 112-character limit on the manifest description |
 | `docs/safari-test.md`, `docs/safari-test.pl.md` | How to test the extension in Safari on a Mac. Keep them in sync |
 | `scripts/build-release.sh` | Builds `dist/no-shorts-vX.Y.Z.zip` (guides + extension folder) |
-| `.github/workflows/release.yml` | When a GitHub release is published, builds the zip and attaches it |
+| `.github/workflows/release.yml` | When a GitHub release is published, builds both install zips and attaches them |
 | `tests/` | End-to-end test with Playwright against a simplified mock of YouTube |
 
 ## Installing on a child's profile
@@ -67,7 +67,7 @@ The mock page (`tests/mock-youtube.html`) is a simplification. A passing test do
 
 1. Bump `version` in `manifest.json`
 2. Merge to `main`
-3. On GitHub: Releases -> Draft a new release -> new tag `vX.Y.Z` -> Publish. The workflow attaches the zip.
+3. On GitHub: Releases -> Draft a new release -> new tag `vX.Y.Z` -> Publish. The workflow attaches the zips.
 
 ## Conventions
 
