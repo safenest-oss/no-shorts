@@ -8,6 +8,8 @@ Tymczasowe rozszerzenie znika po zamknięciu Safari, najpóźniej po 24 godzinac
 
 Nazwy w menu podajemy po polsku i po angielsku. Polskich nazw nie sprawdziliśmy, u Ciebie mogą brzmieć trochę inaczej.
 
+**Wymagania:** potrzebne jest nowsze Safari z przyciskiem **Add Temporary Extension** (według [tego opisu](https://www.stefanvd.net/blog/2026/02/01/how-to-load-and-debug-safari-extensions-without-xcode/) pojawił się w Safari 26). W Safari 16.6 na macOS Big Sur w naszym teście nie dało się dodać lokalnego rozszerzenia. Na takim Macu użyj wersji ze [sklepu Chrome](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) w przeglądarce Chrome.
+
 ## 1. Pobierz pliki
 
 1. Pobierz [ZIP z gałęzi `develop`](https://github.com/safenest-oss/no-shorts/archive/refs/heads/develop.zip).
@@ -56,7 +58,7 @@ Dla porównania wyłącz No Shorts i odśwież stronę. Shorts powinny wrócić.
 
 ## 5. Czy dziecko może to wyłączyć
 
-Na koncie dziecka, bez zamykania Safari:
+Ta część jest opcjonalna. Ma sens tylko wtedy, gdy dziecko ma na Macu skonfigurowane konto dziecka. Wykonaj ją na tym koncie, bez zamykania Safari:
 
 | Nr | Co sprawdzić |
 |---|---|

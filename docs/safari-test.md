@@ -6,6 +6,8 @@ This is a **test**, not a finished version. The first test in Safari on a Mac pa
 
 A temporary extension is removed when you quit Safari, or after 24 hours at the latest ([source](https://moderok.dev/blog/convert-chrome-extension-to-safari-web-extension/)). It is not a way to protect a child permanently.
 
+**Requirements:** a newer Safari with the **Add Temporary Extension** button (according to [this write-up](https://www.stefanvd.net/blog/2026/02/01/how-to-load-and-debug-safari-extensions-without-xcode/) it arrived in Safari 26). In our test, Safari 16.6 on macOS Big Sur offered no way to add a local extension. On such a Mac, use the [Chrome Web Store](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) version in Chrome.
+
 ## 1. Get the files
 
 1. Download the [ZIP of the `develop` branch](https://github.com/safenest-oss/no-shorts/archive/refs/heads/develop.zip).
@@ -54,7 +56,7 @@ To compare, turn No Shorts off and reload. The Shorts should come back.
 
 ## 5. Can a child turn it off
 
-On the child's account, without quitting Safari:
+This part is optional. It only makes sense if the child has a child account set up on the Mac. Run it on that account, without quitting Safari:
 
 | No. | Check |
 |---|---|
