@@ -2,11 +2,11 @@
 
 [English](safari-test.md) | Polski
 
-To jest **test**, a nie gotowa wersja. Rozszerzenia nie sprawdziliśmy jeszcze w Safari. Zgłoszenie z planem: [#26](https://github.com/safenest-oss/no-shorts/issues/26).
+To jest **test**, a nie gotowa wersja. Pierwszy test w Safari na Macu się udał (grudzień 2026: menu i wyszukiwarka bez Shorts). Konta dziecka i Czasu przed ekranem jeszcze nie sprawdziliśmy. Zgłoszenie z planem: [#26](https://github.com/safenest-oss/no-shorts/issues/26).
 
 Tymczasowe rozszerzenie znika po zamknięciu Safari, najpóźniej po 24 godzinach ([źródło](https://moderok.dev/blog/convert-chrome-extension-to-safari-web-extension/)). Nie nadaje się więc do stałej ochrony.
 
-Nazwy w menu podajemy po angielsku i po polsku. Polskich nazw nie sprawdziliśmy, u Ciebie mogą brzmieć trochę inaczej.
+Nazwy w menu podajemy po polsku i po angielsku. Polskich nazw nie sprawdziliśmy, u Ciebie mogą brzmieć trochę inaczej.
 
 ## 1. Pobierz pliki
 
@@ -14,19 +14,33 @@ Nazwy w menu podajemy po angielsku i po polsku. Polskich nazw nie sprawdziliśmy
 2. Jeśli Safari nie rozpakuje go samo, kliknij plik dwa razy.
 3. Zapamiętaj folder, w którym leży plik `manifest.json`.
 
-## 2. Dodaj rozszerzenie
+## 2. Najpierw włącz narzędzia programistyczne
 
-1. Safari → **Ustawienia** (Settings, ⌘ ,) → **Zaawansowane** (Advanced) → zaznacz **Pokaż funkcje dla programistów** (Show features for web developers).
-2. Otwórz nową zakładkę ustawień **Programistyczne** (Developer) i zaznacz **Zezwalaj na niepodpisane rozszerzenia** (Allow unsigned extensions). Mac może poprosić o hasło.
-3. Kliknij **Dodaj tymczasowe rozszerzenie** (Add Temporary Extension) i wskaż folder z `manifest.json`.
-4. W zakładce **Rozszerzenia** (Extensions) włącz **No Shorts**.
-5. Daj dostęp do YouTube: otwórz [youtube.com](https://www.youtube.com), kliknij ikonę rozszerzenia obok paska adresu i wybierz **zawsze zezwalaj na tej stronie** (Always Allow on This Website). Potem odśwież stronę.
+Bez tego kroku nie zobaczysz przycisku do dodania rozszerzenia.
+
+1. Otwórz Safari → **Ustawienia** (Settings, ⌘ ,).
+2. Przejdź do **Zaawansowane** (Advanced).
+3. Zaznacz **Pokaż funkcje dla programistów** (Show features for web developers).
+
+W oknie ustawień pojawi się nowa zakładka **Programistyczne** (Developer).
+
+## 3. Dodaj rozszerzenie
+
+1. W zakładce **Programistyczne** (Developer) zaznacz **Zezwalaj na niepodpisane rozszerzenia** (Allow unsigned extensions). Mac może poprosić o hasło.
+2. Kliknij **Dodaj tymczasowe rozszerzenie** (Add Temporary Extension) i wskaż folder z `manifest.json`.
+3. W zakładce **Rozszerzenia** (Extensions) włącz **No Shorts**.
+4. Otwórz [youtube.com](https://www.youtube.com). Gdy Safari zapyta o dostęp (lub po kliknięciu ikony rozszerzenia obok paska adresu), wybierz **Always Allow on This Website** (zawsze zezwalaj na tej stronie).
+5. Odśwież stronę.
+
+**Do czasu tej zgody Shorts są nadal widoczne.** Nie wybieraj podświetlonego przycisku **Allow for One Day**, bo zgoda wygaśnie po jednym dniu. Opcja dla wszystkich stron (**Every Website**) nie jest potrzebna.
+
+Safari ostrzega, że rozszerzenie może czytać i zmieniać stronę, w tym dane takie jak hasła. To opis tego, na co pozwala taki dostęp. No Shorts niczego nie zbiera ani nie wysyła ([prywatność](../PRIVACY.md)).
 
 Nie widzisz którejś opcji? Zapisz wersję macOS i Safari oraz zrób zrzut ekranu. Na koncie dziecka opcje mogą być zablokowane, to też jest wynik testu.
 
 Jeśli dziecko ma na Macu osobne konto, wykonaj test po zalogowaniu na to konto.
 
-## 3. Czy działa
+## 4. Czy działa
 
 | Nr | Co sprawdzić | Oczekiwany efekt |
 |---|---|---|
@@ -40,7 +54,7 @@ Jeśli dziecko ma na Macu osobne konto, wykonaj test po zalogowaniu na to konto.
 
 Dla porównania wyłącz No Shorts i odśwież stronę. Shorts powinny wrócić.
 
-## 4. Czy dziecko może to wyłączyć
+## 5. Czy dziecko może to wyłączyć
 
 Na koncie dziecka, bez zamykania Safari:
 
@@ -49,10 +63,11 @@ Na koncie dziecka, bez zamykania Safari:
 | S1 | Przed zmianami: czy da się wyłączyć No Shorts bez hasła? |
 | S2 | W **Czasie przed ekranem** (Screen Time) włącz ograniczenia treści i ogranicz strony dla dorosłych. Czy przełącznik No Shorts jest teraz wyszarzony? |
 | S3 | Czy No Shorts nadal działa po włączeniu ograniczeń? |
+| S4 | Czy dziecko może cofnąć dostęp do YouTube w Safari → **Ustawienia** → **Witryny** (Websites), przed i po włączeniu ograniczeń? |
 
 To tylko przypuszczenie, że ograniczenia blokują przełącznik ([notatka dostawcy innego rozszerzenia](https://support.1blocker.com/en/articles/9313634-extensions-are-greyed-out-in-settings)). Wersja z App Store może zachowywać się inaczej niż tymczasowa.
 
-## 5. Posprzątaj po teście
+## 6. Posprzątaj po teście
 
 Zwłaszcza na Macu dziecka:
 
@@ -61,7 +76,7 @@ Zwłaszcza na Macu dziecka:
 3. Odznacz **Pokaż funkcje dla programistów**.
 4. Przywróć poprzednie ustawienia Czasu przed ekranem.
 
-## 6. Wyślij wynik
+## 7. Wyślij wynik
 
 Skopiuj tabelę do komentarza w [#26](https://github.com/safenest-oss/no-shorts/issues/26), po jednej kolumnie na Maca. Zgłoszenie jest publiczne: nie podawaj imion dzieci i zamaż dane osobowe na zrzutach.
 
@@ -80,4 +95,5 @@ Skopiuj tabelę do komentarza w [#26](https://github.com/safenest-oss/no-shorts/
 | S1 wyłączenie bez hasła |  |  |  |
 | S2 przełącznik wyszarzony |  |  |  |
 | S3 działa z ograniczeniami |  |  |  |
+| S4 cofnięcie dostępu |  |  |  |
 ```
