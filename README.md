@@ -50,7 +50,7 @@ A regular extension can also be switched off by a child who has full control of 
 
 Releases newer than v1.0.3 include `no-shorts-safari-vX.Y.Z.zip`. Download it from the [latest release](https://github.com/safenest-oss/no-shorts/releases/latest), unzip it and open `START-HERE.html`.
 
-**This is not permanent protection:** Safari removes a manually added extension when you quit it, or after 24 hours at the latest. It needs a recent Safari on a Mac (not iPhone or iPad). For everyday use choose the Chrome Web Store version.
+**This is not permanent protection:** Safari removes a manually added extension after some time (in our test it survived closing Safari but was gone two days later). It needs a recent Safari on a Mac (not iPhone or iPad). For everyday use choose the Chrome Web Store version.
 
 ## How to check that it works
 
