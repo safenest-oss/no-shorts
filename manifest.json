@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "No Shorts",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Hides YouTube Shorts in feeds, search, menus and channels. Shorts links open as regular videos.",
   "content_scripts": [
     {

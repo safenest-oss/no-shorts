@@ -10,6 +10,7 @@ Malutkie rozszerzenie do Chrome (Manifest V3), które usuwa YouTube Shorts. Czę
 - Usuwa wpis „Shorts" z menu bocznego i paska nawigacji
 - Ukrywa zakładkę „Shorts" na kanałach oraz filtr „Shorts"
 - Przekierowuje linki `youtube.com/shorts/<ID>` do zwykłego odtwarzacza (`/watch?v=<ID>`)
+- Adres `youtube.com/shorts/` bez ID przenosi na stronę główną, więc YouTube nie wybierze za Ciebie żadnego Shorta
 
 Bez śledzenia, bez zapytań sieciowych, bez specjalnych uprawnień. Rozszerzenie działa tylko na `youtube.com`.
 
@@ -63,6 +64,7 @@ Otwórz [youtube.com](https://www.youtube.com) i sprawdź:
 | Wyszukanie popularnego tematu | Wyniki zawierają tylko zwykłe filmy, bez rzędu Shorts |
 | Otwarcie kanału i spojrzenie na zakładki | Brak zakładki „Shorts" |
 | Wklejenie w pasek adresu linku `youtube.com/shorts/<ID>` | Otwiera się jako zwykły film (`/watch?v=<ID>`) |
+| Otwarcie `youtube.com/shorts/` bez ID | Trafiasz na stronę główną YouTube |
 
 Dla porównania wyłącz rozszerzenie przełącznikiem w `chrome://extensions` i odśwież YouTube: Shorts wrócą. Włącz je ponownie, żeby znów je blokować.
 
