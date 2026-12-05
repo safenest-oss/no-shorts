@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Shorts w Safari – instalacja krok po kroku</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif; font-size: 20px; line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 2em; margin-bottom: 0.2em; }
+  h2 { margin-top: 1.8em; font-size: 1.4em; }
+  .lang { font-size: .85em; margin: 0 0 1em; }
+  .lead { font-size: 1.1em; opacity: .85; }
+  .step { display: flex; gap: 16px; margin: 20px 0; padding: 16px 18px; border: 2px solid #8884; border-radius: 14px; }
+  .num { flex: 0 0 auto; width: 2.2em; height: 2.2em; border-radius: 50%; background: #2563eb; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+  .step p { margin: 0 0 .4em; }
+  code, .addr { font-family: ui-monospace, Consolas, monospace; background: #8882; padding: 2px 8px; border-radius: 6px; }
+  .addr { display: inline-block; font-size: 1.1em; user-select: all; }
+  .warn { border-left: 6px solid #d97706; background: #d9770618; padding: 12px 16px; border-radius: 8px; margin: 18px 0; }
+  .ok { border-left: 6px solid #16a34a; background: #16a34a18; padding: 12px 16px; border-radius: 8px; margin: 18px 0; }
+  ul { padding-left: 1.2em; }
+  li { margin: .3em 0; }
+  footer { margin-top: 3em; font-size: .85em; opacity: .7; }
+</style>
+</head>
+<body>
+
+<p class="lang"><a href="START-HERE.html">English version</a></p>
+
+<h1>No Shorts w Safari (Mac)</h1>
+<p class="lead">Rozszerzenie, które usuwa z YouTube krótkie filmy „Shorts". Dodajesz je ręcznie z pobranego folderu.</p>
+
+<div class="warn">
+  <strong>To rozwiązanie tymczasowe.</strong> Safari usuwa takie rozszerzenie po pewnym czasie. W naszym teście przetrwało zamknięcie Safari, ale po dwóch dniach go nie było. Zewnętrzne źródło podaje limit 24 godzin (<a href="https://moderok.dev/blog/convert-chrome-extension-to-safari-web-extension/">źródło</a>); dokładnego czasu nie potwierdziliśmy. Wtedy trzeba dodać je ponownie. <strong>Nie jest to stała ochrona dziecka.</strong> Do codziennego użytku wybierz <a href="https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp">wersję dla Chrome ze sklepu</a>.
+</div>
+
+<h2>Zanim zaczniesz</h2>
+<p>Potrzebujesz Maca z nowym Safari, które ma przycisk <em>Add Temporary Extension</em> (według <a href="https://www.stefanvd.net/blog/2026/02/01/how-to-load-and-debug-safari-extensions-without-xcode/">tego opisu</a> od Safari 26). W naszym teście Safari 16.6 na macOS Big Sur go nie miało. Wtyczka nie działa w ten sposób na iPhonie ani iPadzie.</p>
+<p>Nazwy w menu podajemy po angielsku, a w nawiasie po polsku. Polskich nazw nie sprawdziliśmy, mogą brzmieć trochę inaczej.</p>
+
+<h2>Instalacja</h2>
+<div class="step">
+  <div class="num">1</div>
+  <div>
+    <p><strong>Rozpakuj pobrany plik.</strong></p>
+    <p>Safari zwykle robi to samo. Jeśli nie, kliknij plik dwa razy. Przenieś rozpakowany folder w trwałe miejsce, na przykład do <em>Dokumentów</em>.</p>
+  </div>
+</div>
+<div class="step">
+  <div class="num">2</div>
+  <div>
+    <p><strong>Włącz narzędzia programistyczne.</strong></p>
+    <p>Safari → <em>Settings</em> (Ustawienia) → <em>Advanced</em> (Zaawansowane) → zaznacz <em>Show features for web developers</em> (Pokaż funkcje dla programistów).</p>
+  </div>
+</div>
+<div class="step">
+  <div class="num">3</div>
+  <div>
+    <p><strong>Dodaj rozszerzenie.</strong></p>
+    <p>W nowej zakładce <em>Developer</em> (Programistyczne) zaznacz <em>Allow unsigned extensions</em> (Zezwalaj na niepodpisane rozszerzenia). Kliknij <em>Add Temporary Extension…</em> (Dodaj tymczasowe rozszerzenie) i wskaż folder <code>no-shorts-safari</code>.</p>
+  </div>
+</div>
+<div class="step">
+  <div class="num">4</div>
+  <div>
+    <p><strong>Włącz je.</strong></p>
+    <p>W zakładce <em>Extensions</em> (Rozszerzenia) zaznacz <em>No Shorts</em>.</p>
+  </div>
+</div>
+<div class="step">
+  <div class="num">5</div>
+  <div>
+    <p><strong>Daj dostęp do YouTube.</strong></p>
+    <p>Wejdź na <strong>youtube.com</strong>. Gdy Safari zapyta o dostęp (lub po kliknięciu ikony No Shorts obok paska adresu), wybierz <em>Always Allow on This Website</em> (zawsze zezwalaj na tej stronie). <strong>Nie wybieraj „Allow for One Day”.</strong> Odśwież stronę.</p>
+  </div>
+</div>
+
+<div class="ok">
+  <strong>Gotowe.</strong> W menu YouTube po lewej i w wynikach wyszukiwania nie powinno być Shorts.
+</div>
+
+<h2>Bezpieczeństwo i prywatność</h2>
+<p>Safari ostrzega, że rozszerzenie z dostępem do strony może ją czytać i zmieniać, w tym dane takie jak hasła. No Shorts działa tylko na youtube.com, niczego nie zbiera i nie wysyła. Kod jest otwarty: <span class="addr">github.com/safenest-oss/no-shorts</span></p>
+<div class="warn">
+  Opcja <em>Allow unsigned extensions</em> pozwala włączać także inne niepodpisane rozszerzenia. Pobieraj pliki tylko z naszej strony wydań na GitHubie. Gdy skończysz, usuń rozszerzenie i odznacz obie opcje programistyczne.
+</div>
+
+<h2>Coś nie działa?</h2>
+<ul>
+  <li><strong>Nie widzę zakładki „Developer”.</strong> Wróć do kroku 2.</li>
+  <li><strong>Nie ma przycisku „Add Temporary Extension”.</strong> Safari jest za stare. Zaktualizuj macOS albo użyj wersji dla Chrome.</li>
+  <li><strong>Shorts nadal widać.</strong> Sprawdź krok 5 i odśwież stronę. Jeśli nie pomaga, zgłoś to: <span class="addr">github.com/safenest-oss/no-shorts/issues</span></li>
+</ul>
+
+<footer>
+  No Shorts jest częścią SafeNest – małych, otwartych narzędzi, które czynią Internet bezpieczniejszym dla dzieci. Licencja MIT.
+</footer>
+
+</body>
+</html>

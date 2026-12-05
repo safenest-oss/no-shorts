@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Shorts for Safari – step by step</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif; font-size: 20px; line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 2em; margin-bottom: 0.2em; }
+  h2 { margin-top: 1.8em; font-size: 1.4em; }
+  .lang { font-size: .85em; margin: 0 0 1em; }
+  .lead { font-size: 1.1em; opacity: .85; }
+  .step { display: flex; gap: 16px; margin: 20px 0; padding: 16px 18px; border: 2px solid #8884; border-radius: 14px; }
+  .num { flex: 0 0 auto; width: 2.2em; height: 2.2em; border-radius: 50%; background: #2563eb; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+  .step p { margin: 0 0 .4em; }
+  code, .addr { font-family: ui-monospace, Consolas, monospace; background: #8882; padding: 2px 8px; border-radius: 6px; }
+  .addr { display: inline-block; font-size: 1.1em; user-select: all; }
+  .warn { border-left: 6px solid #d97706; background: #d9770618; padding: 12px 16px; border-radius: 8px; margin: 18px 0; }
+  .ok { border-left: 6px solid #16a34a; background: #16a34a18; padding: 12px 16px; border-radius: 8px; margin: 18px 0; }
+  ul { padding-left: 1.2em; }
+  li { margin: .3em 0; }
+  footer { margin-top: 3em; font-size: .85em; opacity: .7; }
+</style>
+</head>
+<body>
+
+<p class="lang"><a href="START-TUTAJ.html">Wersja polska</a></p>
+
+<h1>No Shorts for Safari (Mac)</h1>
+<p class="lead">An extension that removes YouTube Shorts. You add it manually from the downloaded folder.</p>
+
+<div class="warn">
+  <strong>This is a temporary solution.</strong> Safari removes such an extension after some time. In our own test it survived closing Safari but was gone two days later. A third-party source says the limit is 24 hours (<a href="https://moderok.dev/blog/convert-chrome-extension-to-safari-web-extension/">source</a>); we have not confirmed the exact time. Then you have to add it again. <strong>It is not permanent protection for a child.</strong> For everyday use choose the <a href="https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp">Chrome Web Store version</a>.
+</div>
+
+<h2>Before you start</h2>
+<p>You need a Mac with a recent Safari that has the <em>Add Temporary Extension</em> button (according to <a href="https://www.stefanvd.net/blog/2026/02/01/how-to-load-and-debug-safari-extensions-without-xcode/">this write-up</a>, since Safari 26). In our test, Safari 16.6 on macOS Big Sur did not have it. This method does not work on iPhone or iPad.</p>
+
+<h2>Installation</h2>
+<div class="step">
+  <div class="num">1</div>
+  <div>
+    <p><strong>Unzip the downloaded file.</strong></p>
+    <p>Safari usually does it for you. If not, double-click the file. Move the unzipped folder somewhere permanent, for example <em>Documents</em>.</p>
+  </div>
+</div>
+<div class="step">
+  <div class="num">2</div>
+  <div>
+    <p><strong>Turn on the developer tools.</strong></p>
+    <p>Safari &gt; <em>Settings</em> &gt; <em>Advanced</em> &gt; tick <em>Show features for web developers</em>.</p>
+  </div>
+</div>
+<div class="step">
+  <div class="num">3</div>
+  <div>
+    <p><strong>Add the extension.</strong></p>
+    <p>In the new <em>Developer</em> pane tick <em>Allow unsigned extensions</em>. Click <em>Add Temporary Extension…</em> and choose the <code>no-shorts-safari</code> folder.</p>
+  </div>
+</div>
+<div class="step">
+  <div class="num">4</div>
+  <div>
+    <p><strong>Turn it on.</strong></p>
+    <p>In the <em>Extensions</em> pane tick <em>No Shorts</em>.</p>
+  </div>
+</div>
+<div class="step">
+  <div class="num">5</div>
+  <div>
+    <p><strong>Give it access to YouTube.</strong></p>
+    <p>Open <strong>youtube.com</strong>. When Safari asks about access (or after you click the No Shorts icon next to the address bar), choose <em>Always Allow on This Website</em>. <strong>Do not choose “Allow for One Day”.</strong> Reload the page.</p>
+  </div>
+</div>
+
+<div class="ok">
+  <strong>Done.</strong> There should be no Shorts in the left menu of YouTube or in search results.
+</div>
+
+<h2>Safety and privacy</h2>
+<p>Safari warns that an extension with access to a page can read and change it, including data such as passwords. No Shorts runs only on youtube.com and does not collect or send anything. The code is open: <span class="addr">github.com/safenest-oss/no-shorts</span></p>
+<div class="warn">
+  <em>Allow unsigned extensions</em> also lets other unsigned extensions be turned on. Download the files only from our GitHub releases page. When you finish, remove the extension and untick both developer options.
+</div>
+
+<h2>Something not working?</h2>
+<ul>
+  <li><strong>No “Developer” pane.</strong> Go back to step 2.</li>
+  <li><strong>No “Add Temporary Extension” button.</strong> Your Safari is too old. Update macOS or use the Chrome version.</li>
+  <li><strong>Shorts are still there.</strong> Check step 5 and reload. If that does not help, report it: <span class="addr">github.com/safenest-oss/no-shorts/issues</span></li>
+</ul>
+
+<footer>
+  No Shorts is part of SafeNest, small open source tools that make the Internet safer for children. MIT license.
+</footer>
+
+</body>
+</html>
