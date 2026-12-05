@@ -10,6 +10,7 @@ A tiny Chrome extension (Manifest V3) that removes YouTube Shorts from your expe
 - Removes the "Shorts" entry from the sidebar, the mini guide and the mobile bottom bar
 - Hides the "Shorts" tab on channel pages and the "Shorts" filter chip
 - Redirects `youtube.com/shorts/<ID>` links to the regular player (`/watch?v=<ID>`)
+- Sends `youtube.com/shorts/` (no ID) to the home page, so YouTube cannot pick a Short for you
 
 No tracking, no network requests, no special permissions. The extension only runs on `youtube.com`.
 
@@ -63,6 +64,7 @@ Open [youtube.com](https://www.youtube.com) and verify:
 | Search for any popular topic | Results contain only regular videos, no Shorts row |
 | Open a channel and look at its tabs | No "Shorts" tab |
 | Paste a link like `youtube.com/shorts/<ID>` in the address bar | It opens as a normal video (`/watch?v=<ID>`) |
+| Open `youtube.com/shorts/` without an ID | You land on the YouTube home page |
 
 To compare, turn the extension off with the switch in `chrome://extensions` and reload YouTube: the Shorts come back. Turn it on again to block them.
 
