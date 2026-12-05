@@ -1,5 +1,5 @@
 // No Shorts - content script
-// 1) Redirects /shorts/ID to the regular player (/watch?v=ID)
+// 1) Redirects /shorts/ID to the regular player (/watch?v=ID) and /shorts (no ID) to the home page
 // 2) Hides Shorts UI. CSS (content.css) does most of the work; this script is a
 //    fallback that finds Shorts by link and by visible text, so it keeps working
 //    when YouTube renames its elements.
@@ -7,6 +7,11 @@
 // ---------- 1. Redirect ----------
 
 function redirectShorts() {
+  // /shorts or /shorts/ without an ID: YouTube would pick a Short for us, so go home
+  if (/^\/shorts\/?$/.test(location.pathname)) {
+    location.replace("/");
+    return;
+  }
   const match = location.pathname.match(/^\/shorts\/([\w-]+)/);
   if (match) {
     location.replace("/watch?v=" + match[1]);

@@ -45,6 +45,11 @@ with sync_playwright() as p, tempfile.TemporaryDirectory() as profile:
     page.wait_for_timeout(1000)
     if "/watch?v=abc123" not in page.url:
         failures.append(f"redirect failed, ended at {page.url}")
+    for bare in ("https://www.youtube.com/shorts/", "https://www.youtube.com/shorts"):
+        page.goto(bare)
+        page.wait_for_timeout(1000)
+        if page.evaluate("location.pathname") != "/":
+            failures.append(f"{bare} (no ID) should go to the home page, ended at {page.url}")
     ctx.close()
 
 if failures:
