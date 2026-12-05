@@ -41,6 +41,10 @@ No Shorts is the first tool of SafeNest, a collection of small open source tools
 
 NOTE
 YouTube changes its pages often, so occasionally a Short may slip through. If you see one, please report it at https://github.com/safenest-oss/no-shorts/issues. The extension works in desktop browsers and does not affect the YouTube mobile app.
+
+WHAT'S NEW
+1.0.5 – Opening youtube.com/shorts/ without a video address now takes you to the YouTube home page instead of playing a Short.
+1.0.4 – Shorter extension summary. No change in how it works.
 ```
 
 ## Detailed description (Polish)
@@ -64,7 +68,15 @@ No Shorts to pierwsze narzędzie SafeNest, zbioru małych narzędzi open source,
 
 UWAGA
 YouTube często zmienia swoje strony, więc czasem jakiś Short może się przebić. Zgłoś to proszę: https://github.com/safenest-oss/no-shorts/issues. Rozszerzenie działa w przeglądarkach na komputerze i nie wpływa na aplikację YouTube na telefonie.
+
+CO NOWEGO
+1.0.5 – Otwarcie youtube.com/shorts/ bez adresu filmu przenosi teraz na stronę główną YouTube, zamiast odtwarzać Shorta.
+1.0.4 – Krótszy opis rozszerzenia. Bez zmian w działaniu.
 ```
+
+## Changelog in the description
+
+Add a line to the "WHAT'S NEW" / "CO NOWEGO" block of both descriptions for every release that users can notice, newest first, and paste the updated text into the dashboard together with the new zip. Keep it to what changed for the user. Do not list versions whose changes users cannot see, and do not invent entries for versions that were not released.
 
 ## Privacy practices tab (answers)
 
