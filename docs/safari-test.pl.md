@@ -4,7 +4,7 @@
 
 To jest **test**, a nie gotowa wersja. Pierwszy test w Safari na Macu się udał (grudzień 2026: menu i wyszukiwarka bez Shorts). Konta dziecka i Czasu przed ekranem jeszcze nie sprawdziliśmy. Zgłoszenie z planem: [#26](https://github.com/safenest-oss/no-shorts/issues/26).
 
-Tymczasowe rozszerzenie znika po zamknięciu Safari, najpóźniej po 24 godzinach ([źródło](https://moderok.dev/blog/convert-chrome-extension-to-safari-web-extension/)). Nie nadaje się więc do stałej ochrony.
+Tymczasowe rozszerzenie znika po pewnym czasie. W naszym teście przetrwało zamknięcie Safari, ale po dwóch dniach go nie było; zewnętrzne źródło podaje limit 24 godzin ([źródło](https://moderok.dev/blog/convert-chrome-extension-to-safari-web-extension/)), czego nie potwierdziliśmy. Nie nadaje się więc do stałej ochrony.
 
 Nazwy w menu podajemy po polsku i po angielsku. Polskich nazw nie sprawdziliśmy, u Ciebie mogą brzmieć trochę inaczej.
 

@@ -4,7 +4,7 @@ English | [Polski](safari-test.pl.md)
 
 This is a **test**, not a finished version. The first test in Safari on a Mac passed (December 2026: no Shorts in the menu and search). We have not checked a child's account or Screen Time yet. Plan: [#26](https://github.com/safenest-oss/no-shorts/issues/26).
 
-A temporary extension is removed when you quit Safari, or after 24 hours at the latest ([source](https://moderok.dev/blog/convert-chrome-extension-to-safari-web-extension/)). It is not a way to protect a child permanently.
+A temporary extension is removed after some time. In our test it survived closing Safari but was gone two days later; a third-party source says the limit is 24 hours ([source](https://moderok.dev/blog/convert-chrome-extension-to-safari-web-extension/)), which we have not confirmed. It is not a way to protect a child permanently.
 
 **Requirements:** a newer Safari with the **Add Temporary Extension** button (according to [this write-up](https://www.stefanvd.net/blog/2026/02/01/how-to-load-and-debug-safari-extensions-without-xcode/) it arrived in Safari 26). In our test, Safari 16.6 on macOS Big Sur offered no way to add a local extension. On such a Mac, use the [Chrome Web Store](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) version in Chrome.
 
