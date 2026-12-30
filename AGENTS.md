@@ -41,7 +41,8 @@ No Shorts is a Chrome extension (Manifest V3) that removes YouTube Shorts. It is
 | `docs/safari-test.md`, `docs/safari-test.pl.md` | How to test the extension in Safari on a Mac. Keep them in sync |
 | `scripts/build-release.sh` | Builds `dist/no-shorts-vX.Y.Z.zip` (guides + extension folder) |
 | `.github/workflows/release.yml` | When a GitHub release is published, builds both install zips and attaches them |
-| `tests/` | End-to-end test with Playwright against a simplified mock of YouTube |
+| `.github/workflows/test.yml` | Runs both tests below on every pull request to `develop` and `main` |
+| `tests/` | `e2e.py`: end-to-end test with Playwright against a simplified mock of YouTube. `check_manifest.py`: fails if `manifest.json` asks for a new permission or page |
 
 ## Installing on a child's profile
 
@@ -58,6 +59,7 @@ Chrome profiles supervised with Google Family Link block loading unpacked extens
 
 ```
 pip install playwright && playwright install chromium
+python3 tests/check_manifest.py
 python3 tests/e2e.py
 ```
 

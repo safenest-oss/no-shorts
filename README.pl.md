@@ -7,16 +7,18 @@ Malutkie rozszerzenie do Chrome (Manifest V3), które usuwa YouTube Shorts. Czę
 ## Co robi
 
 - Ukrywa Shorts na stronie głównej, w subskrypcjach, wynikach wyszukiwania i rekomendacjach
-- Usuwa wpis „Shorts" z menu bocznego i paska nawigacji
+- Usuwa wpis „Shorts" z menu bocznego, także zwiniętego
 - Ukrywa zakładkę „Shorts" na kanałach oraz filtr „Shorts"
 - Przekierowuje linki `youtube.com/shorts/<ID>` do zwykłego odtwarzacza (`/watch?v=<ID>`)
 - Adres `youtube.com/shorts/` bez ID przenosi na stronę główną, więc YouTube nie wybierze za Ciebie żadnego Shorta
 
 Bez śledzenia, bez zapytań sieciowych, bez specjalnych uprawnień. Rozszerzenie działa tylko na `youtube.com`.
 
+**Działa na komputerze, nie na telefonie.** Chrome na Androidzie i iPhonie nie obsługuje rozszerzeń. Na telefon zobacz [Jak ograniczyć Shorts na telefonie](docs/youtube-shorts-limit.pl.md).
+
 ## Instalacja
 
-**Najprościej:** zainstaluj ze [sklepu Chrome](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) i kliknij **Dodaj do Chrome**. Działa w Chrome, Edge, Brave i Operze na komputerze.
+**Najprościej:** zainstaluj ze [sklepu Chrome](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) i kliknij **Dodaj do Chrome**. Rozszerzenie przetestowaliśmy tylko w Google Chrome na komputerze. Edge, Brave i Opera mają ten sam silnik, więc może działać i tam, ale tego nie sprawdziliśmy.
 
 Wolisz zainstalować ręcznie (np. ze źródeł)? Zajmuje to około minuty, opis poniżej.
 
@@ -74,7 +76,7 @@ Jeśli jakiś Short się przebije, zobacz sekcję poniżej.
 
 YouTube regularnie zmienia kod strony, więc część selektorów może z czasem przestać działać. Jeśli coś się przebije, [zgłoś problem](../../issues/new/choose) z adresem strony i, jeśli potrafisz, nazwą elementu z narzędzi deweloperskich (DevTools).
 
-Rozszerzenie działa w przeglądarkach na komputerze. Nie wpływa na aplikację YouTube na telefonie.
+Rozszerzenie działa w przeglądarkach na komputerze. Nie wpływa na aplikację YouTube na telefonie, a mobilna wersja strony (`m.youtube.com`) nie jest w pełni obsługiwana ([#25](https://github.com/safenest-oss/no-shorts/issues/25)).
 
 ## Prywatność
 
