@@ -18,7 +18,7 @@ Bez śledzenia, bez zapytań sieciowych, bez specjalnych uprawnień. Rozszerzeni
 
 ## Instalacja
 
-**Najprościej:** zainstaluj ze [sklepu Chrome](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) i kliknij **Dodaj do Chrome**. Działa w Chrome, Edge, Brave i Operze na komputerze.
+**Najprościej:** zainstaluj ze [sklepu Chrome](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) i kliknij **Dodaj do Chrome**. Rozszerzenie przetestowaliśmy tylko w Google Chrome na komputerze. Edge, Brave i Opera mają ten sam silnik, więc może działać i tam, ale tego nie sprawdziliśmy.
 
 Wolisz zainstalować ręcznie (np. ze źródeł)? Zajmuje to około minuty, opis poniżej.
 
