@@ -18,7 +18,7 @@ No tracking, no network requests, no special permissions. The extension only run
 
 ## Installation
 
-**Easiest:** install from the [Chrome Web Store](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) and click **Add to Chrome**. It works in Chrome, Edge, Brave and Opera on a computer.
+**Easiest:** install from the [Chrome Web Store](https://chromewebstore.google.com/detail/no-shorts/mdfcjmongbnjhgmaigbeohlkekepkohp) and click **Add to Chrome**. We have tested it only in Google Chrome on a computer. Edge, Brave and Opera are built on the same engine, so it may work there too, but we have not checked.
 
 Prefer to install it manually (for example from source)? It takes about a minute, see below.
 
