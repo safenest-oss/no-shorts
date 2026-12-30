@@ -7,12 +7,14 @@ A tiny Chrome extension (Manifest V3) that removes YouTube Shorts from your expe
 ## Features
 
 - Hides Shorts shelves and individual Shorts on the home page, subscriptions, search results and recommendations
-- Removes the "Shorts" entry from the sidebar, the mini guide and the mobile bottom bar
+- Removes the "Shorts" entry from the sidebar and the mini guide (the collapsed sidebar)
 - Hides the "Shorts" tab on channel pages and the "Shorts" filter chip
 - Redirects `youtube.com/shorts/<ID>` links to the regular player (`/watch?v=<ID>`)
 - Sends `youtube.com/shorts/` (no ID) to the home page, so YouTube cannot pick a Short for you
 
 No tracking, no network requests, no special permissions. The extension only runs on `youtube.com`.
+
+**It works on a computer, not on a phone.** Chrome on Android and iPhone does not support extensions. For phones, see [Limit Shorts on phones](docs/youtube-shorts-limit.md).
 
 ## Installation
 
@@ -79,7 +81,7 @@ If a Short slips through, see [Known limitations](#known-limitations).
 
 YouTube changes its markup regularly, so some selectors may stop working over time. If a Short slips through, please [open an issue](../../issues/new/choose) with the page where it appeared and, if you can, the element's tag name from DevTools.
 
-The extension works in desktop browsers. It does not affect the YouTube mobile app.
+The extension works in desktop browsers. It does not affect the YouTube mobile app, and the mobile site (`m.youtube.com`) is not fully covered ([#25](https://github.com/safenest-oss/no-shorts/issues/25)).
 
 ## Roadmap
 
